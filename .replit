@@ -66,3 +66,23 @@ pattern = "**/*.{c,h}"
 
 [languages.c.languageServer]
 start = "ccls"
+
+[workflows]
+runButton = "Run File Handler"
+
+[[workflows.workflow]]
+name = "Run File Handler"
+author = 39926451
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd progrumm/arry/File_Handeling"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "gcc handling.c -o handling"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "./handling"
