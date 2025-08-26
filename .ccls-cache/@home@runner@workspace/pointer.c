@@ -1,11 +1,11 @@
-#include <stdio.h>
+// #include <stdio.h>
 
-int main() {
-  int a=21;
-  int* ptr=&a;
+// int main() {
+//   int a=21;
+//   int* ptr=&a;
 
-  printf("d",* ptr);
+//   printf("%d", *ptr);
 
   
-  return 0;
-}
+//   return 0;
+// }
