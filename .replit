@@ -81,8 +81,8 @@ args = "cd progrumm/File_Handeling"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "gcc handling.c -o handling"
+args = "gcc malloc.c -o malloc"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "./handling"
+args = "./malloc"
