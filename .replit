@@ -77,7 +77,7 @@ mode = "sequential"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "cd progrumm/arry/File_Handeling"
+args = "cd progrumm/File_Handeling"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
