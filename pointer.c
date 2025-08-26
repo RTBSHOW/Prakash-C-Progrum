@@ -4,7 +4,7 @@ int main() {
   int a=21;
   int* ptr=&a;
 
-  printf("d",* ptr);
+  printf("%d", *ptr);
 
   
   return 0;
