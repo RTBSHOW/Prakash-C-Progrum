@@ -10,29 +10,33 @@ void traversal(struct Node*pointer)
 {
     while(pointer!= NULL)
     {
-        printf("%d\n",pointer-> data);
+        printf("DATA:%d\n",pointer-> data);
         pointer= pointer-> next;
     }
 }
 
 int main() {
-    //Define the 
+    //Define the Struct Node pointer name.
     struct Node *head;
     struct Node *second;
     struct Node *third;
     struct Node *forth;
-    
+    //Provide storage from heap.
     head= (struct Node*) malloc(sizeof(struct Node));
     second= (struct Node*)malloc(sizeof(struct Node));
     third=(struct Node*)malloc(sizeof(struct Node));
-    forth=
+    forth=(struct Node*)malloc(sizeof(struct Node));
+        //Provideing value and pointer to the named struct data type.
     head-> data=12;
     head-> next= second;
     second->data=32;
     second-> next= third;
     third-> data= 43;
-    third-> next= NULL;
+    third-> next= forth;
+    forth-> data= 54;
+    forth-> next= NULL;
 
+    //traversal of linked list to print.
     traversal(head);
    
     return 0;
