@@ -76,8 +76,7 @@ author = 39926451
 mode = "sequential"
 
 [[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "cd progrumm/File_Handeling && gcc -o malloc malloc.c && ./malloc"
+task = "packager.installForAll"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
