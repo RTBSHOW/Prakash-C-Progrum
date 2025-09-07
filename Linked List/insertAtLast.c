@@ -18,12 +18,17 @@ void traversal(struct Node*pointer)
 void InsertAtLast(struct Node *p, int value)
 {
   struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
-  while(p-> next == NULL)
-    {
-      newNode->data= value;
-      newNode->next =NULL;
-    }
+  newNode->data = value;
+  newNode->next = NULL;
   
+  // Traverse to the last node
+  while(p->next != NULL)
+  {
+    p = p->next;
+  }
+  
+  // Link the new node to the end of the list
+  p->next = newNode;
 }
 
 int main() {
