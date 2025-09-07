@@ -17,7 +17,7 @@ void traversal(struct Node *ptr)
         ptr = ptr->next;
     }
 }
-void InsertAtFirst( struct Node **head,int value)
+void InsertAtFirst(struct Node **head, int value)
 {
     struct Node *new;
     new=(struct Node*)malloc(sizeof(struct Node));
