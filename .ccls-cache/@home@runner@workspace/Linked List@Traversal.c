@@ -16,12 +16,16 @@ void traversal(struct Node*pointer)
 }
 
 int main() {
+    //Define the 
     struct Node *head;
     struct Node *second;
     struct Node *third;
+    struct Node *forth;
+    
     head= (struct Node*) malloc(sizeof(struct Node));
     second= (struct Node*)malloc(sizeof(struct Node));
     third=(struct Node*)malloc(sizeof(struct Node));
+    forth=
     head-> data=12;
     head-> next= second;
     second->data=32;
