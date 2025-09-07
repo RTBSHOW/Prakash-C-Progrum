@@ -68,12 +68,16 @@ pattern = "**/*.{c,h}"
 start = "ccls"
 
 [workflows]
-runButton = "Run File Handler"
+runButton = "Project"
 
 [[workflows.workflow]]
 name = "Run File Handler"
 author = 39926451
 mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "cd progrumm/File_Handeling && gcc -o malloc malloc.c && ./malloc"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
