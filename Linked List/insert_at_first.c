@@ -17,6 +17,7 @@ void traversal(struct Node *ptr)
         ptr = ptr->next;
     }
 }
+
 void InsertAtFirst(struct Node **head, int value)
 {
     struct Node *new;
@@ -24,7 +25,6 @@ void InsertAtFirst(struct Node **head, int value)
     new -> data= value;
     new -> next= *head;
     *head =new;
-
 }
 
 int main()
@@ -47,12 +47,12 @@ int main()
     third->data = 55;
     third->next = NULL;
 
-    // traversal
+    // Get user input and insert at beginning
     int v;
     printf("Enter value to insert:");
     scanf("%d",&v);
 
-   InsertAtFirst(&head,v);
+    InsertAtFirst(&head,v);
     traversal(head);
 
     return 0;
