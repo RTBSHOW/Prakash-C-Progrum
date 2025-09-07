@@ -77,12 +77,7 @@ mode = "sequential"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "cd progrumm/File_Handeling"
+args = "cd progrumm/File_Handeling && gcc -o malloc malloc.c && ./malloc"
 
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "gcc malloc.c -o malloc"
-
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "./malloc"
+[agent]
+expertMode = true
