@@ -68,7 +68,7 @@ pattern = "**/*.{c,h}"
 start = "ccls"
 
 [workflows]
-runButton = "C Program"
+runButton = "Project"
 
 [[workflows.workflow]]
 name = "Run File Handler"
@@ -97,7 +97,7 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "make && ./main"
+args = "make clean && make && ./main"
 
 [workflows.workflow.metadata]
 outputType = "console"
