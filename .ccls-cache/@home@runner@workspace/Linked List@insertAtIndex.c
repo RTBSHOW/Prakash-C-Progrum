@@ -15,26 +15,12 @@ void traversal(struct Node*pointer)
     }
 }
 
-void InsertAtLast(struct Node *p, int value)
-{
-  struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
-  newNode->data = value;
-  newNode->next = NULL;
 
-  // Traverse to the last node
-  while(p->next != NULL)
-  {
-    p = p->next;
-  }
-
-  // Link the new node to the end of the list
-  p->next = newNode;
-}
 // Another way to write this function
 struct Node *InsertAtIndex(struct Node *head, int value, int index )
 {
     struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
-      newNode->data = value;
+      
     struct Node *p= head;
     int i;
     while( i!=index-1)
@@ -42,6 +28,7 @@ struct Node *InsertAtIndex(struct Node *head, int value, int index )
       p=p->next; 
         i++;
     }
+    newNode ->data=value;
     newNode->next=p->next;
     p-> next=newNode;
     return head;

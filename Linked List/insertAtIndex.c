@@ -15,22 +15,6 @@ void traversal(struct Node*pointer)
     }
 }
 
-void InsertAtLast(struct Node *p, int value)
-{
-  struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
-  newNode->data = value;
-  newNode->next = NULL;
-
-  // Traverse to the last node
-  while(p->next != NULL)
-  {
-    p = p->next;
-  }
-
-  // Link the new node to the end of the list
-  p->next = newNode;
-}
-// Another way to write this function
 struct Node *InsertAtIndex(struct Node *head, int value, int index )
 {
     struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
@@ -43,13 +27,20 @@ struct Node *InsertAtIndex(struct Node *head, int value, int index )
     }
     
     struct Node *p = head;
-    int i = 0;  // Initialize to 0!
+    int i = 0;  // IMPORTANT: Initialize to 0!
     
     // Traverse to the position just before the insertion point
     while (i < index-1 && p != NULL)
     {
         p = p->next;
         i++;
+    }
+    
+    // Check if we have a valid position
+    if (p == NULL) {
+        printf("Error: Index out of bounds\n");
+        free(newNode);
+        return head;
     }
     
     // Insert the new node
@@ -86,7 +77,6 @@ int main() {
     scanf("%d",&n);
     printf("Where to insert:");
     scanf("%d",&l);
-  // InsertAtLast(head, n);
    head = InsertAtIndex(head, n,l);
 
     //traversal of linked list to print.
