@@ -36,9 +36,11 @@ struct Node *InsertAtIndex(struct Node *head, int value, int index )
     struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
       newNode->data = value;
     struct Node *p= head;
-    for(int i=0; i!=index-1; i++)
+    int i;
+    while( i!=index-1)
     {
-      p=p->next;  
+      p=p->next; 
+        i++;
     }
     newNode->next=p->next;
     p-> next=newNode;

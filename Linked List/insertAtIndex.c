@@ -43,7 +43,7 @@ struct Node *InsertAtIndex(struct Node *head, int value, int index )
     }
     
     struct Node *p = head;
-    int i = 0;
+    int i = 0;  // Initialize to 0!
     
     // Traverse to the position just before the insertion point
     while (i < index-1 && p != NULL)
