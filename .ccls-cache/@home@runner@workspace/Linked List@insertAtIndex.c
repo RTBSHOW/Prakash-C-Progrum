@@ -36,12 +36,12 @@ struct Node *InsertAtIndex(struct Node *head, int value, int index )
     struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
       newNode->data = value;
     struct Node *p= head;
-    for(int i=0; )
+    for(int i=0; i!=index-1; i++)
     {
       p=p->next;  
     }
-    p ->next=newNode;
-    newNode-> next= NULL;
+    newNode->next=p->next;
+    p-> next=newNode;
     return head;
 }
 
@@ -67,11 +67,13 @@ int main() {
     third-> next= forth;
     forth-> data= 54;
     forth-> next= NULL;
-    int n;
+    int n,l;
     printf("Insert number to insert:");
     scanf("%d",&n);
+    printf("Where to insert:");
+    scanf("%d",&l);
   // InsertAtLast(head, n);
-   head = Insertlast(head, n);
+   head = InsertAtIndex(head, n,l);
 
     //traversal of linked list to print.
     traversal(head);
