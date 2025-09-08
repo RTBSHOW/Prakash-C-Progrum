@@ -51,7 +51,10 @@ int main() {
     third-> next= forth;
     forth-> data= 54;
     forth-> next= NULL;
-  InsertAtLast(head, 100);
+    int n;
+    printf("Insert number to insert");
+    scanf("%d",&n);
+  InsertAtLast(head, n);
 
     //traversal of linked list to print.
     traversal(head);
