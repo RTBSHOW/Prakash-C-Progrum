@@ -68,7 +68,7 @@ pattern = "**/*.{c,h}"
 start = "ccls"
 
 [workflows]
-runButton = "C Program - Auto Compile"
+runButton = "C Program - Delete Last Node"
 
 [[workflows.workflow]]
 name = "Run File Handler"
@@ -102,6 +102,10 @@ args = "C Program - Insert At Last"
 [[workflows.workflow.tasks]]
 task = "workflow.run"
 args = "C Program - Auto Compile"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "C Program - Delete Last Node"
 
 [[workflows.workflow]]
 name = "C Program - Insert At First"
@@ -143,6 +147,17 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "make clean && make auto && ./main"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[workflows.workflow]]
+name = "C Program - Delete Last Node"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "make clean && make delete_last_node && ./main"
 
 [workflows.workflow.metadata]
 outputType = "console"

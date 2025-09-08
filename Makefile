@@ -33,3 +33,6 @@ insert_at_last:
 
 insert_at_index:
 	$(CC) $(CFLAGS) "Linked List/insertAtIndex.c" -o main
+
+delete_last_node:
+	$(CC) $(CFLAGS) "Linked List/deleatLastNode.c" -o main
