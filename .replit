@@ -68,7 +68,6 @@ pattern = "**/*.{c,h}"
 start = "ccls"
 
 [workflows]
-runButton = "Project"
 
 [[workflows.workflow]]
 name = "Run File Handler"

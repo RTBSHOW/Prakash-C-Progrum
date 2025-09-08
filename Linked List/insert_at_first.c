@@ -26,6 +26,17 @@ void InsertAtFirst(struct Node **head, int value)
     new -> next= *head;
     *head =new;
 }
+// Another way to write the function ofInserting 
+struct Node InsertAtFirst2 (struct Node *head, int value)
+{
+    struct Node *new;
+    new=(struct Node*)malloc(sizeof(struct Node));
+    new -> data= value;
+    new -> next= head;
+    head =new;
+    return head;
+    
+}
 
 int main()
 {
