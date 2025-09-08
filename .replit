@@ -68,6 +68,7 @@ pattern = "**/*.{c,h}"
 start = "ccls"
 
 [workflows]
+runButton = "Project"
 
 [[workflows.workflow]]
 name = "Run File Handler"
@@ -88,15 +89,45 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "C Program"
+args = "C Program - Insert At First"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "C Program - Traversal"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "C Program - Insert At Last"
 
 [[workflows.workflow]]
-name = "C Program"
+name = "C Program - Insert At First"
 author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "make clean && make && ./main"
+args = "make clean && make insert_at_first && ./main"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[workflows.workflow]]
+name = "C Program - Traversal"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "make clean && make traversal && ./main"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[workflows.workflow]]
+name = "C Program - Insert At Last"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "make clean && make insert_at_last && ./main"
 
 [workflows.workflow.metadata]
 outputType = "console"
