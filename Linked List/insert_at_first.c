@@ -63,7 +63,7 @@ int main()
     printf("Enter value to insert:");
     scanf("%d",&v);
 
-    // InsertAtFirst(&head,v);
+    InsertAtFirst(&head,v);
     head=InsertAtFirst2(head, v);
     traversal(head);
 
