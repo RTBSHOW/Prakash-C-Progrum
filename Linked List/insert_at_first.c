@@ -27,7 +27,7 @@ void InsertAtFirst(struct Node **head, int value)
     *head =new;
 }
 // Another way to write the function ofInserting 
-struct Node InsertAtFirst2 (struct Node *head, int value)
+struct Node *InsertAtFirst2 (struct Node *head, int value)
 {
     struct Node *new;
     new=(struct Node*)malloc(sizeof(struct Node));
