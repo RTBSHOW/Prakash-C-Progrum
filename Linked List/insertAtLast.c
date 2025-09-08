@@ -52,7 +52,7 @@ int main() {
     forth-> data= 54;
     forth-> next= NULL;
     int n;
-    printf("Insert number to insert");
+    printf("Insert number to insert:");
     scanf("%d",&n);
   InsertAtLast(head, n);
 
