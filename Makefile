@@ -3,16 +3,6 @@ all: main
 CC = clang
 override CFLAGS += -g -Wno-everything -pthread -lm
 
-# Default file to compile if no FILE specified
-DEFAULT_SRC = Linked\ List/insert_at_first.c
-
-# Allow specifying which file to compile: make FILE=filename.c
-ifdef FILE
-	MAIN_SRC = $(FILE)
-else
-	MAIN_SRC = $(DEFAULT_SRC)
-endif
-
 HEADERS = $(shell find . -name '.ccls-cache' -type d -prune -o -type f -name '*.h' -print)
 
 main: $(HEADERS)
