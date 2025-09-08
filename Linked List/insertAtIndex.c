@@ -34,28 +34,14 @@ void InsertAtLast(struct Node *p, int value)
 struct Node *InsertAtIndex(struct Node *head, int value, int index )
 {
     struct Node *newNode=(struct Node*)malloc(sizeof(struct Node));
-    newNode->data = value;
-    
-    // If inserting at the beginning (index 0)
-    if (index == 0) {
-        newNode->next = head;
-        return newNode;
-    }
-    
-    struct Node *p = head;
-    int i = 0;
-    
-    // Traverse to the position just before the insertion point
-    while (i < index-1 && p != NULL)
+      newNode->data = value;
+    struct Node *p= head;
+    for(int i=0; )
     {
-        p = p->next;
-        i++;
+      p=p->next;  
     }
-    
-    // Insert the new node
-    newNode->next = p->next;
-    p->next = newNode;
-    
+    p ->next=newNode;
+    newNode-> next= NULL;
     return head;
 }
 
