@@ -164,3 +164,6 @@ outputType = "console"
 
 [agent]
 expertMode = true
+
+[deployment]
+deploymentTarget = "cloudrun"
